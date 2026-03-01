@@ -1,0 +1,1 @@
+../../../repo/dotfiles/zsh/.config/zsh/conf.d/40-openclaw.zsh
