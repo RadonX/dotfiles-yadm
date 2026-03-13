@@ -4,5 +4,3 @@
 [core]
 	excludesfile = ~/.config/git/ignore
 	quotepath = false
-[safe]
-	directory = /Users/ruonan/.openclaw/workspace-millowner/writing/blog
