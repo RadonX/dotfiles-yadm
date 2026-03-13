@@ -2,7 +2,7 @@
 	name = Radon Co
 	email = radon93@hotmail.com
 [core]
-	excludesfile = /Users/ruonan/.gitignore_global
+	excludesfile = ~/.config/git/ignore
 	quotepath = false
 [safe]
 	directory = /Users/ruonan/.openclaw/workspace-millowner/writing/blog

@@ -1,9 +1,0 @@
-.DS_Store
-.claude-trace/
-.bmad-core
-.claude
-logs/
-.gemini
-palimpsest
-bun.lock
-.kode
